@@ -26,6 +26,14 @@
   <code>ARC REACTOR: 100%</code>&nbsp; • &nbsp;<code>J.A.R.V.I.S.: ONLINE</code>&nbsp; • &nbsp;<code>MARK: JPL-26</code>&nbsp; • &nbsp;<code>SKY TELEMETRY: LIVE</code>&nbsp; • &nbsp;<code>BASE: CHENNAI</code>
 </p>
 
+## Start here: three projects for internship reviewers
+
+| Project | What to look at |
+| --- | --- |
+| [AI-Powered Document Analysis & Extraction](https://github.com/JEROME-PRAKASH-L/AI-Powered-Document-Analysis-Extraction) | Follow a PDF, DOCX, or image from extraction and OCR through to a structured JSON response. The README includes the API request and response format. |
+| [DMI Campus Connect](https://github.com/JEROME-PRAKASH-L/Campus-Connect) | See how a college ERP shares role and permission rules between a Next.js frontend and an Express API backed by PostgreSQL. |
+| [SkillBridge Local](https://github.com/JEROME-PRAKASH-L/skillbridge-local) | Walk through how a business posts a small tech task, a student applies, and an administrator follows delivery. The project README links to the demo. |
+
 > **INVENTOR'S NOTE:** I do not wait for the future to feel inevitable. I study the problem, prototype the system, and make the idea useful.
 
 <p align="center"><img src="./assets/energy-divider.svg" width="100%" alt="" /></p>
